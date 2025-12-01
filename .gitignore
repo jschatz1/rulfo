@@ -1,0 +1,55 @@
+# Xcode
+*.xcuserdata/
+*.xcworkspace/
+DerivedData/
+build/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+*.xcworkspacedata
+
+# llama.cpp build artifacts
+llama.cpp/
+
+# Model files (too large for git)
+*.gguf
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Thumbnails
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Node.js
+node_modules/
+dist/
+*.log
+.svelte-kit/
+
+# Harper Chrome extension build
+harper/packages/chrome-plugin/build/
+harper/packages/components/dist/
+harper/packages/lint-framework/dist/
+harper/packages/harper.js/dist/
+
+# pnpm
+.pnpm-store/

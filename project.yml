@@ -1,0 +1,89 @@
+name: Rulfo
+options:
+  bundleIdPrefix: com.rulfo
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "15.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    ARCHS: arm64
+    VALID_ARCHS: arm64
+    ONLY_ACTIVE_ARCH: NO
+
+targets:
+  Rulfo:
+    type: application
+    platform: macOS
+    sources:
+      - path: Rulfo
+        excludes:
+          - "*.entitlements"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rulfo.app
+        PRODUCT_NAME: Rulfo
+        INFOPLIST_GENERATION_MODE: GeneratedFile
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_OBJC_BRIDGING_HEADER: $(PROJECT_DIR)/Rulfo/LlamaBridge.h
+        HEADER_SEARCH_PATHS:
+          - $(PROJECT_DIR)/llama.cpp
+          - $(PROJECT_DIR)/llama.cpp/include
+          - $(PROJECT_DIR)/llama.cpp/ggml/include
+        LIBRARY_SEARCH_PATHS:
+          - $(PROJECT_DIR)/llama.cpp/build
+          - $(PROJECT_DIR)/llama.cpp/build/src
+          - $(PROJECT_DIR)/llama.cpp/build/ggml/src
+          - $(PROJECT_DIR)/llama.cpp/build/ggml/src/ggml-metal
+          - $(PROJECT_DIR)/llama.cpp/build/ggml/src/ggml-blas
+        OTHER_LDFLAGS:
+          - -lc++
+          - -lllama
+          - -lggml
+          - -lggml-base
+          - -lggml-cpu
+          - -lggml-metal
+          - -lggml-blas
+          - -framework Metal
+          - -framework MetalKit
+          - -framework Accelerate
+          - -framework Foundation
+        CODE_SIGN_ENTITLEMENTS: $(PROJECT_DIR)/Rulfo/Rulfo.entitlements
+        CODE_SIGN_STYLE: Automatic
+      configs:
+        Debug:
+          SWIFT_OPTIMIZATION_LEVEL: -Onone
+        Release:
+          SWIFT_OPTIMIZATION_LEVEL: -O
+    dependencies: []
+    preBuildScripts: []
+    postBuildScripts: []
+    scheme:
+      testTargets: []
+      gatherCoverageData: false
+    attributes:
+      SystemCapabilities:
+        com.apple.Sandbox:
+          enabled: true
+
+schemes:
+  Rulfo:
+    build:
+      targets:
+        Rulfo: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release

@@ -1,0 +1,406 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		398985E358B9BCEA137EF5EA /* RulfoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12BC1DB4C867CDA6BA4BDC22 /* RulfoApp.swift */; };
+		45EF1669D04BD1B826E6103A /* ServerStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96B0C69C38A019D27F6B7904 /* ServerStatus.swift */; };
+		4DF271718FC52CDE5D4D3368 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F4115FA079A268741DC63320 /* Assets.xcassets */; };
+		5C736E57FC61F2969B97A12F /* LLMEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52309A406550A852B880906B /* LLMEngine.swift */; };
+		5D0E6CD2174C7BD4C6862274 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F486DF515A203B92F40879C1 /* AppDelegate.swift */; };
+		74BE2745BC264A7A967B02EA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCDC277C9B3921E6B2F4BD0B /* ContentView.swift */; };
+		84B84EB3C9F3B9B6948175D1 /* GrammarRewriteServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35E7BA9344303251B40634C2 /* GrammarRewriteServer.swift */; };
+		C870D79D40506646B78E2572 /* ModelLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB74340AC235E57DBB4BDE3E /* ModelLocator.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		12BC1DB4C867CDA6BA4BDC22 /* RulfoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RulfoApp.swift; sourceTree = "<group>"; };
+		1E984686C1F3BD369AE73FA3 /* Rulfo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Rulfo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		35E7BA9344303251B40634C2 /* GrammarRewriteServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrammarRewriteServer.swift; sourceTree = "<group>"; };
+		52309A406550A852B880906B /* LLMEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMEngine.swift; sourceTree = "<group>"; };
+		586DE18F4CADC9DC62D9C145 /* LlamaBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LlamaBridge.h; sourceTree = "<group>"; };
+		96B0C69C38A019D27F6B7904 /* ServerStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerStatus.swift; sourceTree = "<group>"; };
+		F4115FA079A268741DC63320 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F486DF515A203B92F40879C1 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FB74340AC235E57DBB4BDE3E /* ModelLocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelLocator.swift; sourceTree = "<group>"; };
+		FCDC277C9B3921E6B2F4BD0B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		09384D63C7BF47E8E895A7AB /* Rulfo */ = {
+			isa = PBXGroup;
+			children = (
+				F486DF515A203B92F40879C1 /* AppDelegate.swift */,
+				F4115FA079A268741DC63320 /* Assets.xcassets */,
+				FCDC277C9B3921E6B2F4BD0B /* ContentView.swift */,
+				35E7BA9344303251B40634C2 /* GrammarRewriteServer.swift */,
+				586DE18F4CADC9DC62D9C145 /* LlamaBridge.h */,
+				52309A406550A852B880906B /* LLMEngine.swift */,
+				FB74340AC235E57DBB4BDE3E /* ModelLocator.swift */,
+				12BC1DB4C867CDA6BA4BDC22 /* RulfoApp.swift */,
+				96B0C69C38A019D27F6B7904 /* ServerStatus.swift */,
+				B4F73C47C1546EE44ACDF38E /* Resources */,
+			);
+			path = Rulfo;
+			sourceTree = "<group>";
+		};
+		B4F73C47C1546EE44ACDF38E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		BFFB69D3856475CD27461BD3 = {
+			isa = PBXGroup;
+			children = (
+				09384D63C7BF47E8E895A7AB /* Rulfo */,
+				C8F5738B7EE62A3DE2876070 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C8F5738B7EE62A3DE2876070 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1E984686C1F3BD369AE73FA3 /* Rulfo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		70B71804C9BD40B0F3DE3202 /* Rulfo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6BC9F511210E1250FD9958FF /* Build configuration list for PBXNativeTarget "Rulfo" */;
+			buildPhases = (
+				64C006E52123D6CA4EB464BE /* Sources */,
+				782C54431E8E82735DB1C966 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Rulfo;
+			packageProductDependencies = (
+			);
+			productName = Rulfo;
+			productReference = 1E984686C1F3BD369AE73FA3 /* Rulfo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9CB4A79AD0F9501D710341C2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					70B71804C9BD40B0F3DE3202 = {
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = {
+							com.apple.Sandbox = {
+								enabled = YES;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 4B28791BE1A028E992499397 /* Build configuration list for PBXProject "Rulfo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BFFB69D3856475CD27461BD3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				70B71804C9BD40B0F3DE3202 /* Rulfo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		782C54431E8E82735DB1C966 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DF271718FC52CDE5D4D3368 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		64C006E52123D6CA4EB464BE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5D0E6CD2174C7BD4C6862274 /* AppDelegate.swift in Sources */,
+				74BE2745BC264A7A967B02EA /* ContentView.swift in Sources */,
+				84B84EB3C9F3B9B6948175D1 /* GrammarRewriteServer.swift in Sources */,
+				5C736E57FC61F2969B97A12F /* LLMEngine.swift in Sources */,
+				C870D79D40506646B78E2572 /* ModelLocator.swift in Sources */,
+				398985E358B9BCEA137EF5EA /* RulfoApp.swift in Sources */,
+				45EF1669D04BD1B826E6103A /* ServerStatus.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1787DD6D9C9DD3C47651807B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "$(PROJECT_DIR)/Rulfo/Rulfo.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/llama.cpp",
+					"$(PROJECT_DIR)/llama.cpp/include",
+					"$(PROJECT_DIR)/llama.cpp/ggml/include",
+				);
+				INFOPLIST_GENERATION_MODE = GeneratedFile;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/llama.cpp/build",
+					"$(PROJECT_DIR)/llama.cpp/build/src",
+					"$(PROJECT_DIR)/llama.cpp/build/ggml/src",
+					"$(PROJECT_DIR)/llama.cpp/build/ggml/src/ggml-metal",
+					"$(PROJECT_DIR)/llama.cpp/build/ggml/src/ggml-blas",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"-lc++",
+					"-lllama",
+					"-lggml",
+					"-lggml-base",
+					"-lggml-cpu",
+					"-lggml-metal",
+					"-lggml-blas",
+					"-framework Metal",
+					"-framework MetalKit",
+					"-framework Accelerate",
+					"-framework Foundation",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rulfo.app;
+				PRODUCT_NAME = Rulfo;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(PROJECT_DIR)/Rulfo/LlamaBridge.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		21D1A52FD322ED16E6C92135 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				VALID_ARCHS = arm64;
+			};
+			name = Debug;
+		};
+		4A8D6476A3665AB27CD6B378 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				VALID_ARCHS = arm64;
+			};
+			name = Release;
+		};
+		C84D3B66A52D1A2C81DE3AFB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "$(PROJECT_DIR)/Rulfo/Rulfo.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/llama.cpp",
+					"$(PROJECT_DIR)/llama.cpp/include",
+					"$(PROJECT_DIR)/llama.cpp/ggml/include",
+				);
+				INFOPLIST_GENERATION_MODE = GeneratedFile;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/llama.cpp/build",
+					"$(PROJECT_DIR)/llama.cpp/build/src",
+					"$(PROJECT_DIR)/llama.cpp/build/ggml/src",
+					"$(PROJECT_DIR)/llama.cpp/build/ggml/src/ggml-metal",
+					"$(PROJECT_DIR)/llama.cpp/build/ggml/src/ggml-blas",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"-lc++",
+					"-lllama",
+					"-lggml",
+					"-lggml-base",
+					"-lggml-cpu",
+					"-lggml-metal",
+					"-lggml-blas",
+					"-framework Metal",
+					"-framework MetalKit",
+					"-framework Accelerate",
+					"-framework Foundation",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rulfo.app;
+				PRODUCT_NAME = Rulfo;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(PROJECT_DIR)/Rulfo/LlamaBridge.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4B28791BE1A028E992499397 /* Build configuration list for PBXProject "Rulfo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				21D1A52FD322ED16E6C92135 /* Debug */,
+				4A8D6476A3665AB27CD6B378 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6BC9F511210E1250FD9958FF /* Build configuration list for PBXNativeTarget "Rulfo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1787DD6D9C9DD3C47651807B /* Debug */,
+				C84D3B66A52D1A2C81DE3AFB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9CB4A79AD0F9501D710341C2 /* Project object */;
+}

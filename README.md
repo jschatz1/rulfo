@@ -4,6 +4,10 @@ A local-first grammar checker and writing assistant powered by llama.cpp. Named 
 
 Rulfo runs entirely on your Mac using Apple Silicon's Metal GPU acceleration. No data leaves your device.
 
+## Based on Harper
+
+This project is built on top of [Harper](https://github.com/elijah-potter/harper), an open-source grammar checker created by Elijah Potter. Harper provides the fast, rule-based grammar checking engine that powers the Chrome extension's instant feedback. Rulfo extends Harper with local AI capabilities for more nuanced suggestions and text rewriting.
+
 ## Features
 
 - **Local AI** - All processing happens on-device using llama.cpp with Metal
@@ -21,7 +25,7 @@ A SwiftUI app that provides text rewriting capabilities:
 
 ### Chrome Extension (`/harper`)
 
-A browser extension for real-time grammar checking:
+A browser extension for real-time grammar checking, based on Harper's Chrome plugin:
 - Integrates with Harper for rule-based grammar checking
 - AI-powered suggestions via the Rulfo backend
 - Works in any text field (Gmail, Docs, Twitter, etc.)
@@ -84,4 +88,6 @@ Then load the extension from `harper/packages/chrome-plugin/build/` in Chrome.
 
 ## License
 
-MIT
+Apache 2.0 - See [LICENSE](LICENSE)
+
+Harper is also licensed under Apache 2.0. See [harper/LICENSE](harper/LICENSE) for details.

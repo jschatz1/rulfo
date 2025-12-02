@@ -56,6 +56,7 @@ targets:
           - -framework Foundation
         CODE_SIGN_ENTITLEMENTS: $(PROJECT_DIR)/Rulfo/Rulfo.entitlements
         CODE_SIGN_STYLE: Automatic
+        ENABLE_HARDENED_RUNTIME: YES
       configs:
         Debug:
           SWIFT_OPTIMIZATION_LEVEL: -Onone
